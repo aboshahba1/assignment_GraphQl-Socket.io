@@ -1,0 +1,7 @@
+
+node_modules
+dist
+.env
+.env.development
+.env.production
+src/config/social-app-80511-firebase-adminsdk-fbsvc-946af63583.json
